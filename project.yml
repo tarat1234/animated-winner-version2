@@ -1,0 +1,22 @@
+name: Musicamente
+options:
+  bundleIdPrefix: com.musicamente
+targets:
+  Musicamente:
+    type: application
+    platform: iOS
+    deploymentTarget: "26.0"
+    sources: [Sources, Assets.xcassets]
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.musicamente.app
+      ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+      SWIFT_VERSION: "5.0"
+      TARGETED_DEVICE_FAMILY: "1"
+    info:
+      path: Info.plist
+      properties:
+        UILaunchScreen: {}
+        UIBackgroundModes: [audio]
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
